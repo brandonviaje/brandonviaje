@@ -13,7 +13,6 @@ brandon@dev:~$ tree skills
 skills
 ├── interests
 │   ├── machine-learning / ai
-│   ├── compilers
 │   └── software-engineering
 ├── languages
 │   ├── python
