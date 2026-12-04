@@ -13,7 +13,7 @@ brandon@dev:~$ tree skills
 skills
 ├── interests
 │   ├── machine-learning / ai
-│   ├── quality-assurance
+│   ├── fintech
 │   └── software-engineering
 ├── languages
 │   ├── python
