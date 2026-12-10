@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="12" height="20" viewBox="0 0 12 20">
-  <rect x="1" y="2" width="9" height="16" fill="#9ece6a">
-    <animate
-      attributeName="opacity"
-      values="1;0;1"
-      dur="1s"
-      repeatCount="indefinite"
-    />
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="10" height="16" viewBox="0 0 10 16">
+  <rect x="1" y="1" width="8" height="14" fill="#9ece6a">
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur="1s"
+             repeatCount="indefinite"/>
   </rect>
 </svg>
