@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="10" height="16" viewBox="0 0 10 16">
-  <rect x="1" y="1" width="8" height="14" fill="#9ece6a">
+     width="8" height="16" viewBox="0 0 8 16">
+  <rect x="3" y="1" width="2" height="14" fill="#ffffff">
     <animate attributeName="opacity"
              values="1;0;1"
              dur="1s"
