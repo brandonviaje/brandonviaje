@@ -26,5 +26,5 @@ skills
 brandon@dev:~$ contact
 email:    <a href="mailto:viajebrandon@gmail.com">viajebrandon@gmail.com</a>
 linkedin: <a href="https://www.linkedin.com/in/brandon-viaje/">linkedin</a>
-
 </pre>
+![](https://nirzak-streak-stats.vercel.app/?user=brandonviaje&theme=transparent&hide_border=true)
