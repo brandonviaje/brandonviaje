@@ -7,7 +7,7 @@
 ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ ╚═╝  ╚═══╝      ╚═══╝  ╚═╝╚═╝  ╚═╝ ╚════╝ ╚══════╝      
   
 brandon@dev:~$ whoami
-brandon
+brandon — systems, fintech &amp; ml developer
 
 brandon@dev:~$ tree skills
 skills
@@ -24,9 +24,7 @@ skills
     └── QA-testing
 
 brandon@dev:~$ contact
-email: viajebrandon@gmail.com
+email:    <a href="mailto:viajebrandon@gmail.com">viajebrandon@gmail.com</a>
+linkedin: <a href="https://www.linkedin.com/in/brandon-viaje/">linkedin</a>
 
 </pre>
-
-![](https://nirzak-streak-stats.vercel.app/?user=brandonviaje&theme=tokyonight&hide_border=true)<br/>
-
