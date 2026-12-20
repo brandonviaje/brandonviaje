@@ -17,6 +17,7 @@ skills
 │   └── software-engineering
 ├── languages
 │   ├── python
+│   ├── goLang
 │   └── c/c++20
 └── systems
     ├── linux/unix
