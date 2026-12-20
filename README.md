@@ -7,7 +7,7 @@
 ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝  ╚═════╝ ╚═╝  ╚═══╝      ╚═══╝  ╚═╝╚═╝  ╚═╝ ╚════╝ ╚══════╝      
   
 brandon@dev:~$ whoami
-brandon — systems &amp; ml/ bob the builder 
+brandon — systems &amp; ml/bob the builder 
 
 brandon@dev:~$ tree skills
 skills
